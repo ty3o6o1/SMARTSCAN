@@ -1,9 +1,7 @@
 # Demo ve Ekran Görüntüleri (`demo/`)
 
-GitHub `README.md` dosyasında görüntülenmek üzere aşağıdaki dosyaları bu klasöre ekleyin:
+Bu klasörde SMARTSCAN uygulamasının demo videosu ve ekran görüntüleri yer almaktadır:
 
-* `demo.gif` — Uygulamanın 15–30 saniyelik ekran kaydı (belge yükleme, tarama modu değiştirme ve indirme).
-* `ekran_calisma_alani.png` — Sol orijinal (4 köşe işaretli) + sağ işlenmiş belge ekran görüntüsü.
-* `ekran_karsilastirma.png` — Önce/Sonra perde karşılaştırması ekran görüntüsü.
-* `ekran_manuel_kose.png` — Manuel 4 köşe düzeltme ekran görüntüsü.
-* `ekran_islem_adimlari.png` — 6 adımlı OpenCV ara çıktıları ekran görüntüsü.
+* `Ekran Kaydı 2026-12-16 154835.mp4` — Uygulamanın kullanım videosu[cite: 10, 18].
+* `Ekran görüntüsü 2026-12-16 155519.png` — Algılanan 4 belge köşesi ekran görüntüsü[cite: 13, 15].
+* `Ekran görüntüsü 2026-12-16 155529.png` — Siyah-beyaz işlenmiş belge ekran görüntüsü[cite: 14, 15].

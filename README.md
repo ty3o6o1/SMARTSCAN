@@ -4,13 +4,13 @@
 
 SMARTSCAN, bilgisayar kamerası veya yüklenen fotoğraflar üzerinden kâğıt belgeleri otomatik algılayan, eğik perspektifi düzelten, gölgeleri gideren ve profesyonel taranmış belge görünümüne dönüştüren **klasik bilgisayarlı görü tabanlı** bir web/masaüstü uygulamasıdır.
 
-> ⚠️ **Klasik Görüntü İşleme Yaklaşımı:** Projede derin öğrenme veya hazır eğitilmiş hiçbir model (YOLO, MediaPipe, TensorFlow, PyTorch, `cv2.dnn` vb.) kullanılmamıştır. Tüm işlemler yalnızca **OpenCV** ve **NumPy** kullanılarak standart bir dizüstü bilgisayarın **CPU**'su üzerinde gerçek zamanlıya yakın hızda (20–65 ms) çalışır.
+> ⚠️ **Klasik Görüntü İşleme Yaklaşımı:** Projede derin öğrenme veya hazır eğitilmiş hiçbir model (YOLO, MediaPipe, TensorFlow, PyTorch, `cv2.dnn` vb.) kullanılmamıştır. Tüm işlemler yalnızca **OpenCV** ve **NumPy** kullanılarak standart bir dizüstü bilgisayarın **CPU**'su üzerinde gerçek zamanlıya yakın hızda çalışır.
 
 ---
 
 ## 🎬 Demo
 
-![SMARTSCAN Demo](demo/demo.gif)
+[SMARTSCAN Demo Videosunu İzle](demo/Ekran%20Kayd%C4%B1%202026-12-16%20154835.mp4)
 
 ---
 
@@ -135,20 +135,16 @@ SMARTSCAN/
 │
 ├── samples/                   # Test için örnek belge görüntüleri
 ├── outputs/                   # Yerel kaydedilen taranmış belgeler
-└── demo/                      # Ekran görüntüleri ve demo GIF/video
+└── demo/                      # Ekran görüntüleri ve demo videosu
 ```
 
 ---
 
 ## 📸 Ekran Görüntüleri
 
-| Ana Çalışma Alanı (Otomatik Algılama) | Önce / Sonra Karşılaştırması |
+| Orijinal Görüntü ve Algılanan 4 Köşe | İşlenmiş Belge (Siyah-Beyaz Mod) |
 | :---: | :---: |
-| ![Çalışma Alanı](demo/ekran_calisma_alani.png) | ![Karşılaştırma](demo/ekran_karsilastirma.png) |
-
-| Manuel Köşe Düzeltme | İşlem Adımları (OpenCV Ara Çıktıları) |
-| :---: | :---: |
-| ![Manuel Köşe](demo/ekran_manuel_kose.png) | ![İşlem Adımları](demo/ekran_islem_adimlari.png) |
+| ![Algılanan Köşeler](demo/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-12-16%20155519.png) | ![İşlenmiş Belge](demo/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-12-16%20155529.png) |
 
 ---
 
