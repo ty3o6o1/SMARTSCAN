@@ -10,7 +10,7 @@ SMARTSCAN, bilgisayar kamerası veya yüklenen fotoğraflar üzerinden kâğıt 
 
 ## 🎬 Demo
 
-[SMARTSCAN Demo Videosunu İzle](demo/Ekran%20Kayd%C4%B1%202026-12-16%20154835.mp4)
+[SMARTSCAN Demo Videosunu İzle](demo/demo.mp4)
 
 ---
 
